@@ -6,6 +6,21 @@ An unofficial field guide to selected gameplay changes in a fan mod for the **Ja
 
 This repository contains documentation only. It includes no installer, game data, or playable build. English skill labels below are descriptive translations.
 
+## New skill designs · December 13, 2026
+
+Browse [76 officer builds in English, Japanese and Korean](OFFICERS.md) or explore the [new skill mechanics](SKILLS.md). These are design targets pending implementation and testing.
+
+| Officer | Existing or reported setup | Planned setup |
+|---|---|---|
+| Zhang Fei 張飛 장비 | 闘神・連戦 | 闘神・連戦・**百錬** |
+| Yan Liang 顔良 안량 | 威風 | 威風・**騎将** |
+| Yang Yi 楊儀 양의 | 強行 | 強行・**落石・運搬** |
+| Lü Meng 呂蒙 여몽 | 心攻・抗槍 | 心攻・抗槍・**阿蒙・機略** |
+| Guo Jia 郭嘉 곽가 | 鬼謀・慎重 | 鬼謀・**洞察** |
+| Zhang Liao 張遼 장료 | 威風・抗槍 | 威風・抗槍・**堅守・説得** |
+
+**What happens when Zhang Fei falls for a trick?** With 百錬, a successful enemy stratagem teaches him something even while he suffers its effects. Three ordinary hits and one critical hit would earn him 100 Intelligence EXP.
+
 ## How to read an officer's skills
 
 The headline skill can hide part of the build. Open the full skill description to see the additional effects. For example, Zhang Fei still displays 闘神, but the mod also gives him 連戦.
