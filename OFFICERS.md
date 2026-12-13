@@ -1,107 +1,107 @@
-# Officer builds · 武将特技 · 무장 특기
+# 武将76人の特技一覧
 
-[Main guide](README.md) · [Skill effects](SKILLS.md)
+[한국어](OFFICERS.ko.md) · [総合案内](README.md) · [特技の効果](SKILLS.md)
 
-**December 13, 2026 design snapshot.** Each row shows the planned build unless marked **Current** or **Retained**. Current means recorded in the mod, with playtesting still in progress. A leading **+** lists additions only. Other skills stay in place. Groups help you find officers across scenarios and do not prescribe allegiance.
+2026年12月13日時点。**現行**と記した行以外は変更案です。現行の組み合わせも一部は実機検証中です。先頭の「+」は追加分のみを示し、既存の特技は残ります。分類は検索用で、シナリオでの所属を指定するものではありません。
 
 
-## Shu
+## 蜀
 
-| Officer | 漢字 | 한국어 | Skills | Notes |
-|---|---|---|---|---|
-| Zhang Fei | 張飛 | 장비 | 闘神・連戦・百錬 | Learn from enemy stratagems |
-| Yang Yi | 楊儀 | 양의 | 強行・落石・運搬 | Keep 強行 primary. Combine fast marches with rockfalls and transport duty. |
-| Liu Bei | 劉備 | 유비 | 仁政・遁走・怒髪 | Current |
-| Guan Yu | 関羽 | 관우 | 神将・威風 | Current |
-| Zhao Yun | 趙雲 | 조운 | 槍神・洞察・不屈・抗槍 | Current. Retains 洞察. |
-| Zhuge Liang | 諸葛亮 | 제갈량 | 神算・慎重・工神 | Add siege mastery |
-| Jiang Wei | 姜維 | 강유 | +阿蒙 | Accelerated growth |
-| Huang Yueying | 黄月英 | 황월영 | 射程・内助 | Range and spouse support |
-| Sun Shangxiang | 孫尚香 | 손상향 | 弓将・規律 | Resist false reports |
-| Lady Mi | 糜氏 | 미씨 | 内助・救援 | Protect companions from capture |
-| Guan Ping | 関平 | 관평 | 補佐・沈着 | Support Guan Yu and resist disruption |
-| Guan Xing | 関興 | 관흥 | 昂揚・遠射 | Crossbow aptitude B → A |
-| Zhang Bao | 張苞 | 장포 | 駆逐 | Replace 掃討 |
-| Yan Yan | 厳顔 | 엄안 | 弓将・待伏 | Archery and ambush |
-| Ma Zhong | 馬忠 | 마충 | 踏破・落石 | Shu namesake only |
-| Fa Zheng | 法正 | 법정 | 待伏・説得 | Ambush and recruitment |
-| Ma Liang | 馬良 | 마량 | 能吏・説得・親蛮 | Production and diplomacy |
-| Wang Ping | 王平 | 왕평 | +堅守 | Garrison defense |
-| Luo Xian | 羅憲 | 나헌 | +堅守 | Garrison defense |
-| Zhou Cang | 周倉 | 주창 | +水縛 | Naval capture |
-| Jiang Wan | 蔣琬 | 장완 | +文神 | City development |
-| Dong Yun | 董允 | 동윤 | +治政 | Order and production |
-| Lü Kai | 呂凱 | 여개 | 南中 | Regional movement |
+| 武将 | 特技 | 備考 |
+|---|---|---|
+| 張飛（장비） | 闘神・連戦・百錬 | 敵の計略を受けて成長 |
+| 楊儀（양의） | 強行・落石・運搬 | 強行を主特技に、落石と輸送を両立 |
+| 劉備（유비） | 仁政・遁走・怒髪 | 現行。君主特技「仁徳」は仮称 |
+| 関羽（관우） | 神将・威風 | 現行 |
+| 趙雲（조운） | 槍神・洞察・不屈・抗槍 | 現行。洞察を維持 |
+| 諸葛亮（제갈량） | 神算・慎重・工神 | 攻城に工神を追加 |
+| 姜維（강유） | +阿蒙 | 成長を加速 |
+| 黄月英（황월영） | 射程・内助 | 射程と配偶者支援 |
+| 孫尚香（손상향） | 弓将・規律 | 偽報対策 |
+| 糜氏（미씨） | 内助・救援 | 味方の捕縛を防ぐ |
+| 関平（관평） | 補佐・沈着 | 関羽の支援と撹乱対策 |
+| 関興（관흥） | 昂揚・遠射 | 弩兵適性をBからAへ |
+| 張苞（장포） | 駆逐 | 掃討を駆逐に変更 |
+| 厳顔（엄안） | 弓将・待伏 | 弓と伏兵 |
+| 馬忠（마충） | 踏破・落石 | 蜀の馬忠のみ |
+| 法正（법정） | 待伏・説得 | 伏兵と登用 |
+| 馬良（마량） | 能吏・説得・親蛮 | 生産と外交 |
+| 王平（왕평） | +堅守 | 拠点防衛 |
+| 羅憲（나헌） | +堅守 | 拠点防衛 |
+| 周倉（주창） | +水縛 | 水上での捕縛 |
+| 蔣琬（장완） | +文神 | 都市開発 |
+| 董允（동윤） | +治政 | 治安と生産 |
+| 呂凱（여개） | 南中 | 地域限定の機動力 |
 
-## Wei
+## 魏
 
-| Officer | 漢字 | 한국어 | Skills | Notes |
-|---|---|---|---|---|
-| Cao Cao | 曹操 | 조조 | 虚実 | Retained |
-| Sima Yi | 司馬懿 | 사마의 | 深謀・慎重・強行 | Add forced march |
-| Guo Jia | 郭嘉 | 곽가 | 鬼謀・洞察 | Replace 慎重 |
-| Zhang Liao | 張遼 | 장료 | 威風・抗槍・堅守・説得 | Add the last two to the current pair |
-| Hao Zhao | 郝昭 | 학소 | 守神 | Rework the composite and remove 工神 |
-| Xu Huang | 徐晃 | 서황 | 戟将・沈着 | Keep 戟将 primary |
-| Xiahou Dun | 夏侯惇 | 하후돈 | +不屈・怒髪 | Resilience and morale recovery |
-| Xiahou Yuan | 夏侯淵 | 하후연 | 勇将 | Replace 弓将 |
-| Dian Wei | 典韋 | 전위 | +不屈 | Retain existing primary |
-| Jia Xu | 賈詡 | 가후 | 反計・深謀・看破 | Counter enemy stratagems |
-| Cheng Yu | 程昱 | 정욱 | 掎角・言毒・看破 | Coordinated attacks and counterplay |
-| Xun Yu | 荀彧 | 순욱 | 妙計・眼力・文神 | Strategy and administration |
-| Chen Deng | 陳登 | 진등 | 詭計・言毒 | Dual stratagem specialist |
-| Xin Pi | 辛毗 | 신비 | +沈着 | Resist disruption |
-| Ma Jun | 馬鈞 | 마균 | 発明・工神 | Siege specialist |
-| Liu Ye | 劉曄 | 유엽 | 射程・工神 | Range and siege mastery |
-| Zhang Chunhua | 張春華 | 장춘화 | 秘計・内助 | Spouse support |
-| Shi Huan | 史渙 | 사환 | +断糧 | Supply interdiction |
+| 武将 | 特技 | 備考 |
+|---|---|---|
+| 曹操（조조） | 虚実 | 現行。君主特技「天機」は仮称 |
+| 司馬懿（사마의） | 深謀・慎重・強行 | 強行を追加 |
+| 郭嘉（곽가） | 鬼謀・洞察 | 慎重を洞察に変更 |
+| 張遼（장료） | 威風・抗槍・堅守・説得 | 現行の二つに堅守と説得を追加 |
+| 郝昭（학소） | 守神 | 工神を外し、守神の効果を再編 |
+| 徐晃（서황） | 戟将・沈着 | 戟将を主特技として維持 |
+| 夏侯惇（하후돈） | +不屈・怒髪 | 粘り強さと気力回復 |
+| 夏侯淵（하후연） | 勇将 | 弓将を勇将に変更 |
+| 典韋（전위） | +不屈 | 主特技を維持 |
+| 賈詡（가후） | 反計・深謀・看破 | 敵の計略に対抗 |
+| 程昱（정욱） | 掎角・言毒・看破 | 一斉攻撃と計略対策 |
+| 荀彧（순욱） | 妙計・眼力・文神 | 計略と内政 |
+| 陳登（진등） | 詭計・言毒 | 二つの計略特技を併用 |
+| 辛毗（신비） | +沈着 | 撹乱対策 |
+| 馬鈞（마균） | 発明・工神 | 攻城に特化 |
+| 劉曄（유엽） | 射程・工神 | 射程と攻城 |
+| 張春華（장춘화） | 秘計・内助 | 配偶者支援 |
+| 史渙（사환） | +断糧 | 敵の補給を妨害 |
 
-## Wu
+## 呉
 
-| Officer | 漢字 | 한국어 | Skills | Notes |
-|---|---|---|---|---|
-| Sun Jian | 孫堅 | 손견 | +威風 | Expected primary 駆逐 needs checking |
-| Sun Quan | 孫権 | 손권 | 地利 | Ruler effect |
-| Huang Gai | 黄蓋 | 황개 | 火攻・水将・焔衝 | Current. Ram confusion confirmed, fire needs playtesting. |
-| Lü Meng | 呂蒙 | 여몽 | 心攻・抗槍・阿蒙・機略 | Add the last two to the current pair |
-| Lu Xun | 陸遜 | 육손 | 鬼謀・慎重・火攻 | Add fire attacks |
-| Zhou Yu | 周瑜 | 주유 | 火神・水神 | Fire and naval mastery |
-| Zhou Tai | 周泰 | 주태 | 水神・駆逐 | Naval mastery and normal attack criticals |
-| Gan Ning | 甘寧 | 감녕 | 威風・槍神 | Spear specialist |
-| He Qi | 賀斉 | 하제 | 昂揚・遁走 | Restore 昂揚 as primary |
-| Lu Su | 魯粛 | 노숙 | +眼力・指導 | Retain economic primary, exact skill unverified |
-| Lu Kang | 陸抗 | 육항 | +堅守 | Garrison defense |
-| Zhang Zhao | 張昭 | 장소 | +文神 | City development |
-| Gu Yong | 顧雍 | 고옹 | 眼力・治政 | Discovery and administration |
-| Zhang Hong | 張紘 | 장굉 | 築城・論客 | Construction and debate |
-| Jiang Qin | 蒋欽 | 장흠 | +水縛 | Naval capture |
-| Dong Xi | 董襲 | 동습 | +水縛 | Naval capture |
+| 武将 | 特技 | 備考 |
+|---|---|---|
+| 孫堅（손견） | +威風 | 主特技は駆逐の見込み。要確認 |
+| 孫権（손권） | 地利 | 君主時に発動 |
+| 黄蓋（황개） | 火攻・水将・焔衝 | 現行。激突による混乱は確認済み、着火は要検証 |
+| 呂蒙（여몽） | 心攻・抗槍・阿蒙・機略 | 現行の二つに阿蒙と機略を追加 |
+| 陸遜（육손） | 鬼謀・慎重・火攻 | 火攻を追加 |
+| 周瑜（주유） | 火神・水神 | 火計と水戦 |
+| 周泰（주태） | 水神・駆逐 | 水戦と通常攻撃のクリティカル |
+| 甘寧（감녕） | 威風・槍神 | 槍兵に特化 |
+| 賀斉（하제） | 昂揚・遁走 | 昂揚を主特技に戻す |
+| 魯粛（노숙） | +眼力・指導 | 経済系の主特技を維持。名称は要確認 |
+| 陸抗（육항） | +堅守 | 拠点防衛 |
+| 張昭（장소） | +文神 | 都市開発 |
+| 顧雍（고옹） | 眼力・治政 | 発見と内政 |
+| 張紘（장굉） | 築城・論客 | 建設と舌戦 |
+| 蒋欽（장흠） | +水縛 | 水上での捕縛 |
+| 董襲（동습） | +水縛 | 水上での捕縛 |
 
-## Hebei and Xiliang
+## 河北・西涼
 
-| Officer | 漢字 | 한국어 | Skills | Notes |
-|---|---|---|---|---|
-| Yan Liang | 顔良 | 안량 | 威風・騎将 | Keep 威風 primary and add cavalry mastery |
-| Wen Chou | 文醜 | 문추 | 騎将・猛者 | Keep 騎将 primary |
-| Zhang He | 張郃 | 장합 | 騎将・昂揚 | Keep 騎将 primary where already assigned |
-| Shen Pei | 審配 | 심배 | 鉄壁・堅守 | Field and garrison defense |
-| Tian Feng | 田豊 | 전풍 | +看破 | Stratagem defense |
-| Ju Shou | 沮授 | 저수 | +慎重 | Counter guaranteed success |
-| Xu You | 許攸 | 허유 | +断糧 | Supply interdiction |
-| Gongsun Zan | 公孫瓚 | 공손찬 | 白馬・騎将 | Cavalry specialist |
-| Ma Teng | 馬騰 | 마등 | 繁殖・親羌 | Horses and regional ties |
-| Han Sui | 韓遂 | 한수 | 長駆・断糧 | Mobility and supply interdiction |
-| Chenggong Ying | 成公英 | 성공영 | 親羌・待伏 | Regional ties and ambush |
+| 武将 | 特技 | 備考 |
+|---|---|---|
+| 顔良（안량） | 威風・騎将 | 威風を主特技に騎将を追加 |
+| 文醜（문추） | 騎将・猛者 | 騎将を主特技として維持 |
+| 張郃（장합） | 騎将・昂揚 | 騎将が主特技の場合は維持 |
+| 審配（심배） | 鉄壁・堅守 | 野戦と拠点防衛 |
+| 田豊（전풍） | +看破 | 計略対策 |
+| 沮授（저수） | +慎重 | 計略の必中効果に対抗 |
+| 許攸（허유） | +断糧 | 敵の補給を妨害 |
+| 公孫瓚（공손찬） | 白馬・騎将 | 騎兵に特化 |
+| 馬騰（마등） | 繁殖・親羌 | 軍馬と地域外交 |
+| 韓遂（한수） | 長駆・断糧 | 機動力と補給妨害 |
+| 成公英（성공영） | 親羌・待伏 | 地域外交と伏兵 |
 
-## Other and cross-faction officers
+## その他・複数勢力ゆかりの武将
 
-| Officer | 漢字 | 한국어 | Skills | Notes |
-|---|---|---|---|---|
-| Lü Bu | 呂布 | 여포 | 飛将・不屈・強行・怒髪・抗槍 | Current |
-| Kuai Liang | 蒯良 | 괴량 | 待伏・落石 | Current |
-| Xu Shu | 徐庶 | 서서 | 機略・看破 | Stratagem specialist |
-| Lady Cai | 蔡氏 | 채씨 | 言毒 | Speech specialist |
-| Meng Da | 孟達 | 맹달 | 遠射 | Crossbow range |
-| Zhang Song | 張松 | 장송 | +看破 | Tentative |
-| King Duosi | 朶思大王 | 타사대왕 | 南中 | Regional movement |
-| Yang Song | 楊松 | 양송 | — | Remove 奪金 without replacement |
+| 武将 | 特技 | 備考 |
+|---|---|---|
+| 呂布（여포） | 飛将・不屈・強行・怒髪・抗槍 | 現行 |
+| 蒯良（괴량） | 待伏・落石 | 現行 |
+| 徐庶（서서） | 機略・看破 | 計略に特化 |
+| 蔡氏（채씨） | 言毒 | 弁舌に特化 |
+| 孟達（맹달） | 遠射 | 弩兵の射程延長 |
+| 張松（장송） | +看破 | 検討中 |
+| 朶思大王（타사대왕） | 南中 | 地域限定の機動力 |
+| 楊松（양송） | — | 奪金を外し、特技なしに変更 |

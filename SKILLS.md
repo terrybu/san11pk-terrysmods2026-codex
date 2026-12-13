@@ -1,55 +1,55 @@
-# New skills and balance proposals · 新特技 · 신규 특기
+# 新特技と調整案
 
-[Main guide](README.md) · [Officer builds](OFFICERS.md)
+[한국어](SKILLS.ko.md) · [総合案内](README.md) · [武将一覧](OFFICERS.md) · [戦闘・季節・君主](CAMPAIGN.md)
 
-These are planned rules for the Japanese PK edition. Values may change after playtesting. English titles describe the effects.
+日本語版向けの設計案です。数値は実機検証で変わる可能性があります。
 
-## Learning through battle
+## 成長特技
 
-### 百錬 · 백련 · Tempered by experience
+### 百錬｜張飛
 
-**Zhang Fei** keeps 闘神 and 連戦. Each hostile stratagem that takes effect on his unit grants him **20 Intelligence EXP**, or **40 on a critical success**. He still suffers the effect. He earns nothing from failed attempts, immunity, or friendly actions.
+闘神・連戦に追加します。敵の計略が自部隊に成功するたび、張飛本人が通常成功で知力経験値を**20**、クリティカルで**40**獲得します。計略の効果はそのまま受けます。失敗、免疫、味方や自分による計略は対象外です。
 
-A three-turn disruption awards EXP once when it lands. If a second enemy lands a fresh stratagem, that earns a separate award. At 100 EXP per point, 50 ordinary successes would give 10 Intelligence points before growth limits. Deputies without 百錬 earn nothing from this effect.
+撹乱が3ターン続いても獲得は最初の1回だけです。別の計略が新たに成功すれば再び獲得します。経験値100で知力が1上がる場合、通常成功50回で上限適用前に知力が10上がります。百錬を持たない副将には入りません。
 
-### 阿蒙 · 아몽 · Accelerated learning
+### 阿蒙｜呂蒙・姜維
 
-**Lü Meng and Jiang Wei** earn double personal EXP across Leadership, Strength, Intelligence, Politics, Charisma and troop aptitudes. Eligible deputy awards count too. Merit and faction technique points stay unchanged.
+統率・武力・知力・政治・魅力と全兵科適性の獲得経験値が本人だけ2倍になります。副将として得る分も含みます。功績と勢力の技巧ポイントは対象外です。
 
-PK officer development also takes half as long for the holder. A 60-day course would take 30 days at the same cost and grant the same fixed reward. How 阿蒙 combines with 指導 remains open.
+本人が武将育成を受ける期間も半分になります。60日なら30日で、費用と固定報酬は変わりません。指導と重なる場合の倍率は未定です。
 
-## Field tactics and logistics
+## 野戦と補給
 
-| Skill | Proposed rule |
+| 特技 | 効果案 |
 |---|---|
-| 遠射 원사 | Meng Da and Guan Xing gain one hex of maximum crossbow range for ordinary shots and eligible tactics. Minimum range stays fixed. Stacking with range technology is undecided. |
-| 断糧 단량 | Enemy units adjacent to Han Sui, Shi Huan or Xu You consume 30% more carried food at the usual supply check. |
-| 南中 남중 | Lü Kai and King Duosi gain 25% movement in 建寧 and 雲南 regardless of ownership. |
-| 水縛 수박 | Zhou Cang, Jiang Qin and Dong Xi get a 50% skill capture chance when defeating a unit in water combat. |
-| 挑発 도발 | On its next action, the enemy tries to attack the caster or moves toward them. Intelligence and personality influence success. 沈着 grants immunity. |
-| 掎角 기각 | With two, three or at least four actual attackers, the proposed confusion chances are 50%, 65% and 100% respectively. |
-| 連戦 연전 | Extend repeat attacks to tactics without charging morale for the second strike. |
+| 遠射 | 孟達・関興の弩兵は通常射撃と対象戦法の最大射程が1マス延長。最短射程は維持。射程技術との併用は未定。 |
+| 断糧 | 韓遂・史渙・許攸に隣接する敵部隊の携行兵糧消費が通常の消費時に30%増加。 |
+| 南中 | 呂凱・朶思大王は建寧・雲南の領内で支配勢力を問わず移動力が25%上昇。 |
+| 水縛 | 周倉・蒋欽・董襲が水戦で敵部隊を壊滅させると50%の確率で捕縛。 |
+| 挑発 | 敵は次の行動で使用者を攻撃し、無理なら接近。知力と性格で成否が変わり、沈着には無効。 |
+| 掎角 | 一斉攻撃に2部隊で混乱率50%、3部隊で65%、4部隊以上で100%。免疫を考慮。 |
+| 連戦 | 戦法にも連続攻撃を適用し、2撃目の気力消費をなくす案。 |
 
-**Campaign conditions.** From December through February, deployed combat units would consume 20% more food and lose 10% movement. Separately, home territory would cut consumption by 20% and raise effective defense by 20%. Enemy territory would increase consumption by 20%. Combined rounding and stacking need testing.
+[一斉攻撃・伏兵の計算、冬の兵糧消費と領地補正](CAMPAIGN.md)
 
-## Defending a base
+## 拠点防衛
 
-**堅守 견수** reduces incoming damage to a friendly city, gate or port while the officer is stationed there. Multiply effective Leadership by 0.25 to get the percentage reduction, capped at 25%. With Leadership 80 and 96 in the same base, only the stronger holder counts, for a 24% reduction.
+**堅守**　自勢力の都市・関・港に駐留すると、実効統率 × 0.25%だけ拠点の被害を軽減します。上限は25%で、最も効果の高い1人だけを採用します。統率80と96の武将がいれば軽減率は24%です。
 
-The six planned defenders are Hao Zhao, Zhang Liao, Lu Kang, Wang Ping, Luo Xian and Shen Pei. **Hao Zhao’s 守神** combines 不屈, 金剛 and 堅守. In the field, his normal attacks against land siege units would always score critical hits. Attacking a building does not qualify. The similar-sounding **水神** on Zhou Yu and Zhou Tai is a naval skill.
+対象は郝昭・張遼・陸抗・王平・羅憲・審配です。郝昭の**守神**は不屈・金剛・堅守を兼ね、野戦で陸上の攻城兵器部隊を通常攻撃すると必ずクリティカルになります。建物への攻撃は対象外です。周瑜・周泰の**水神**は水戦用の別特技です。
 
-**地利 지리** applies across Sun Quan’s faction while he rules. Bases take 10% less troop and durability damage and gain 10% more ordinary income, harvests, weapons and horses. Interaction with 堅守 is still under review.
+孫権の**地利**による拠点被害10%軽減と経済・生産の10%増加は[君主特技の構想](CAMPAIGN.md)を参照してください。
 
-## Administration and support
+## 内政と支援
 
-- **文神 문신** speeds internal facility development by 20% in the city where Zhang Zhao, Jiang Wan or Xun Yu serves.
-- **治政 치정** gives Gu Yong and Dong Yun 20% larger public-order gains, two extra order points monthly and 20% shorter ship and siege equipment production times.
-- **説得 설득** adds 20 percentage points to eligible recruitment rolls for free officers and 10 for prisoners or serving enemies, capped at 100%. Ma Liang, Fa Zheng and Zhang Liao are planned holders.
-- **眼力 안력** keeps guaranteed hidden-officer discovery and adds 10 percentage points to eligible hidden-item rolls.
-- **内助 내조** restores five morale per turn when spouses deploy together. **救援 구원** protects Lady Mi’s companions from capture when their unit falls. Lady Mi herself remains vulnerable.
+- **文神**　張昭・蔣琬・荀彧のいる都市で内政施設の開発速度が20%上昇します。
+- **治政**　顧雍・董允のいる都市で治安上昇量が20%増え、毎月さらに治安が2上がります。兵器と艦船の生産期間は20%短縮されます。
+- **説得**　馬良・法正・張遼の登用成功率に在野武将なら20ポイント、捕虜・敵将なら10ポイントを加えます。登用可能な相手に限り、上限は100%です。
+- **眼力**　隠れた武将を必ず発見する効果に加え、対象となる宝物の発見率が10ポイント上がります。
+- **内助**　夫婦が同じ部隊にいると毎ターン気力が5回復します。糜氏の**救援**は部隊壊滅時に同じ部隊の仲間を捕縛から守ります。糜氏本人は対象外です。
 
-## Experimental resource transfers
+## 気力・兵糧を奪う計略の試案
 
-**奪気 탈기** costs 10 morale and transfers 20 enemy morale on success or 30 on a critical hit. **奪糧 탈량** costs 50 morale even with 百出. With Intelligence 80 and room to receive supplies, a normal success against 50,000 rations would take 4,000 from a combat unit or 8,000 from a transport.
+**奪気**は気力10を消費し、敵から通常20、クリティカル時30の気力を奪います。**奪糧**は百出があっても気力50を消費します。知力80で受け入れ余地が十分なら、兵糧50,000を持つ敵に通常成功した場合、戦闘部隊から4,000、輸送隊から8,000を奪います。
 
-The Yellow Turban test lineup gives Zhang Jue (張角) 奪糧 and his brothers Zhang Bao (張宝) and Zhang Liang (張梁) 奪気. These assignments are tentative. Zhang Fei’s son Zhang Bao (張苞) has a separate build.
+黄巾の試案では張角に奪糧、弟の張宝・張梁に奪気を割り当てます。張飛の子の張苞とは別人です。

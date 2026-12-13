@@ -1,64 +1,54 @@
-# Sangokushi XI PK · Skills and mechanics
+# 三國志11 パワーアップキット｜武将特技と戦闘の変更点
 
-**三國志11 パワーアップキット · 삼국지 11 PK · Romance of the Three Kingdoms XI**
+**日本語** · [한국어로 읽기](README.ko.md)
 
-An unofficial field guide to selected gameplay changes in a fan mod for the **Japanese Steam edition** (app 628070). These rules describe the mod. Other editions and the base game may behave differently.
+[武将76人の特技一覧](OFFICERS.md) ｜ [新特技と調整案](SKILLS.md) ｜ [一斉攻撃・伏兵・季節・君主](CAMPAIGN.md)
 
-This repository contains documentation only. It includes no installer, game data, or playable build. English skill labels below are descriptive translations.
+日本語版（Steam、アプリ番号 628070）向けの非公式改造を紹介します。原作や他の版とは仕様が異なる場合があります。ここで公開しているのは解説資料のみです。ゲームデータ、導入用ファイル、プレイ可能な改造版は含みません。
 
-## New skill designs · December 13, 2026
+## 特技の変更案（2026年12月13日）
 
-Browse [76 officer builds in English, Japanese and Korean](OFFICERS.md) or explore the [new skill mechanics](SKILLS.md). These are design targets pending implementation and testing.
+**張飛が敵の計略にかかったら？** 新特技「百錬」では計略の効果を受けながら知力経験値を得ます。通常成功3回とクリティカル1回で合計100です。以下は実装・検証前の案です。
 
-| Officer | Existing or reported setup | Planned setup |
+| 武将 | 現行・報告値 | 変更案 |
 |---|---|---|
-| Zhang Fei 張飛 장비 | 闘神・連戦 | 闘神・連戦・**百錬** |
-| Yan Liang 顔良 안량 | 威風 | 威風・**騎将** |
-| Yang Yi 楊儀 양의 | 強行 | 強行・**落石・運搬** |
-| Lü Meng 呂蒙 여몽 | 心攻・抗槍 | 心攻・抗槍・**阿蒙・機略** |
-| Guo Jia 郭嘉 곽가 | 鬼謀・慎重 | 鬼謀・**洞察** |
-| Zhang Liao 張遼 장료 | 威風・抗槍 | 威風・抗槍・**堅守・説得** |
+| 張飛 | 闘神・連戦 | 闘神・連戦・**百錬** |
+| 顔良 | 威風 | 威風・**騎将** |
+| 楊儀 | 強行 | 強行・**落石・運搬** |
+| 呂蒙 | 心攻・抗槍 | 心攻・抗槍・**阿蒙・機略** |
+| 郭嘉 | 鬼謀・慎重 | 鬼謀・**洞察** |
+| 張遼 | 威風・抗槍 | 威風・抗槍・**堅守・説得** |
 
-**What happens when Zhang Fei falls for a trick?** With 百錬, a successful enemy stratagem teaches him something even while he suffers its effects. Three ordinary hits and one critical hit would earn him 100 Intelligence EXP.
+## 現行の複数特技の見方
 
-## How to read an officer's skills
+武将情報の特技名だけでは全効果が分かりません。張飛は「闘神」と表示されますが、詳細説明を開くと「連戦」も確認できます。
 
-The headline skill can hide part of the build. Open the full skill description to see the additional effects. For example, Zhang Fei still displays 闘神, but the mod also gives him 連戦.
+| 武将 | 表示特技 | 追加特技 |
+|---|---|---|
+| 関羽 | 神将 | 威風 |
+| 黄蓋 | 火攻 | 水将・焔衝 |
+| 張飛 | 闘神 | 連戦 |
+| 趙雲 | 槍神 | 洞察・不屈・抗槍 |
+| 劉備 | 仁政 | 遁走・怒髪 |
+| 呂布 | 飛将 | 不屈・強行・怒髪・抗槍 |
 
-| Officer | Japanese | Korean | Displayed skill | Additional skills |
-| --- | --- | --- | --- | --- |
-| Guan Yu | 関羽 | 관우 | 神将 | 威風 |
-| Huang Gai | 黄蓋 | 황개 | 火攻 | 水将 · 焔衝 |
-| Zhang Fei | 張飛 | 장비 | 闘神 | 連戦 |
-| Zhao Yun | 趙雲 | 조운 | 槍神 | 洞察 · 不屈 · 抗槍 |
-| Liu Bei | 劉備 | 유비 | 仁政 | 遁走 · 怒髪 |
-| Lü Bu | 呂布 | 여포 | 飛将 | 不屈 · 強行 · 怒髪 · 抗槍 |
+### 焔衝と怒髪の確認方法
 
-## Two interactions to test
+**焔衝**　黄蓋が水上で「激突」に成功すると敵は混乱します。敵が生き残ればそのマスに火が1回分つき、すでに燃えていれば残り時間は変わらない仕様です。着火の検証には、火のないマスと燃えているマスで成功前後の残り時間を比べてください。
 
-### 焔衝 · Fiery ram
+**怒髪**　劉備や呂布の部隊が敵の戦法を受け、通常の発動条件を満たすと気力が15回復します。範囲攻撃の巻き添えでも対象です。上限まで15以上の余裕を残し、直撃時と巻き添え時の気力を兵力被害と分けて記録してください。
 
-When Huang Gai lands a naval ram, the target becomes confused. If it survives, its tile also catches fire for one tick. Ramming a target on a burning tile leaves the existing fire timer unchanged.
+## 調整値早見表
 
-To isolate the fire effect, compare successful rams on clear and burning tiles. Record the remaining fire duration before and after each hit.
+| 項目 | 効果 |
+|---|---|
+| 訓練・巡察 | 上昇量が通常の1.5倍 |
+| 探索 | 闇市場がある都市でも宝物の発見判定値が2倍。必ず見つかるわけではありません。 |
+| 親善 | 金500、外交府があれば250 |
+| 共同作戦の交渉 | 金500から。承諾判定では提示額を2倍として扱います。 |
+| 装備 | 武器は武力、名馬は統率、書物は知力か政治を強化 |
+| 指揮兵数上限 | 一般武将の1.3倍から君主の2倍まで |
 
-### 怒髪 · Fury
+## 検証結果の報告
 
-Liu Bei and Lü Bu both gain **15 morale** when an enemy tactic succeeds against their unit and the normal activation checks pass. Area tactics qualify too.
-
-Start below the morale cap so the whole gain is visible. Compare a direct hit with a hit on a secondary unit inside an area effect. Track morale separately from damage taken.
-
-## Balance reference
-
-| System | Mod rule |
-| --- | --- |
-| Training and patrol | Multiply the normal gain by 1.5. |
-| Search | Double the item discovery roll, including in cities with a Black Market. This does not guarantee a find. |
-| Gifts | Pay 500 gold normally or 250 with a Diplomacy Office. |
-| Joint attacks | Offers start at 500 gold. Each gold piece counts twice toward acceptance. |
-| Equipment | Weapons raise Strength, horses raise Leadership, and books raise Intelligence or Politics. |
-| Troop capacity | Multipliers range from 1.3× for ordinary officers to 2× for rulers. |
-
-## Comparing results
-
-For a correction, open an issue with the edition, language, difficulty, officer, action, and expected and observed values. Include the original skill name where possible. Keep saves, game files, logs, and personal paths off the issue tracker.
+訂正は課題欄に、製品版・言語・難易度・武将・行動・予想値・実測値と、可能なら特技の原名を記載してください。セーブデータ、ゲームファイル、ログ、個人の端末のパスは投稿しないでください。
